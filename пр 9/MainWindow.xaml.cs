@@ -21,4 +21,4 @@ namespace пр_9
             InitializeComponent();
         }
     }
-}
+} 
