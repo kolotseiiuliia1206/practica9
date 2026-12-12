@@ -1,24 +1,23 @@
-﻿using System.Text;
+﻿using np_9.Views; 
 using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
 
-namespace пр_9
+namespace np_9
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         public MainWindow()
         {
             InitializeComponent();
+            // При запуске приложения сразу показываем страницу товаров
+            MainFrame.Navigate(new ProductsPage());
         }
+
+        // Обработчик кнопки "Товары"
+        private void GoToProducts(object sender, RoutedEventArgs e)
+            => MainFrame.Navigate(new ProductsPage());
+
+        // Обработчик кнопки "Корзина"
+        private void GoToCart(object sender, RoutedEventArgs e)
+            => MainFrame.Navigate(new CartPage());
     }
-} 
+}
